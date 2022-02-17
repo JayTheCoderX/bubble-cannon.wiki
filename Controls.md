@@ -9,6 +9,8 @@ Press **Q** or **E** to switch to the last or next weapon.
 
 If you have any land mines (indicated on bottom-right), you can place them with **Z**. They will detonate when an enemy bubble passes nearby.
 
+![Screenshot 2022-02-17 211502](https://user-images.githubusercontent.com/99644884/154455489-8e321c56-8f72-4391-b960-b332bfa85fcd.png)
+
 Booster pads can be placed in edit mode. Click on the hammer in the bottom right to toggle edit mode.
 
 In edit mode, click and drag to place a booster pad. To remove the pad, hold shift and click on the pad.
