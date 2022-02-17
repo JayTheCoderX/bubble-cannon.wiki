@@ -1,4 +1,5 @@
 Use **W A S D** to move your bubble blaster.
+
 ![Screenshot 2022-02-17 210850](https://user-images.githubusercontent.com/99644884/154453924-efdd7faa-229d-4cb7-a295-3ef7d82e6578.png)
 
 Press or hold **space** to fire one or multiple shots, respectively.
