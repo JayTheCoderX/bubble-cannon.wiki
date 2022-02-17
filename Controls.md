@@ -3,6 +3,7 @@ Use **W A S D** to move your bubble blaster.
 ![The bubble blaster](https://user-images.githubusercontent.com/99644884/154453924-efdd7faa-229d-4cb7-a295-3ef7d82e6578.png)
 
 Press or hold **space** to fire one or multiple shots, respectively.
+
 ![Some bullets from the "machine gun" weapon](https://user-images.githubusercontent.com/99644884/154454885-8852b1e2-7de1-4993-9413-4cb995e80bae.png)
 
 Press **Q** or **E** to switch to the last or next weapon.
