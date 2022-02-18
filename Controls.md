@@ -12,7 +12,7 @@ If you have any land mines (indicated on bottom-right), you can place them with 
 
 ![Some land mines and a shockwave](https://user-images.githubusercontent.com/99644884/154455583-ddce4367-09c0-440c-a0bc-f223560da2d4.png)
 
-Booster pads can be placed in edit mode. Click on the hammer in the bottom right to toggle edit mode.
+Booster Pads push enemies in the direction of their ammos, but will break eventually. Booster pads can be placed in edit mode. Click on the hammer in the bottom right to toggle edit mode.
 
 In edit mode, click and drag to place a booster pad. To remove the pad, hold shift and click on the pad.
 
